@@ -1,0 +1,22 @@
+{
+  "encrypted_content": "QfsD4bQpVYP4nvP8AQmAXMX_xd8MRBuTH8Ly3CmKb60nWKcKYDx7LV_o5aRgH_Qgvpf2IbPhkBJXNJV5Wb26RPXVyAvmx-tVfogeoZHQwJzHci9xOvCSBrcjdo0mo5h6WV8ddg==",
+  "salt": "d-qS-SH2ZPKxFg26QYla6cCvvC8Ool33HfDIehWIFJE=",
+  "iv": "efzMxDd4SpgfWyXpIbQd6w==",
+  "expiry_time": "2025-11-09T03:38:31.220168",
+  "attempts_left": 3,
+  "security_level": 1,
+  "metadata": {
+    "description": "No description",
+    "tags": "general",
+    "version": "2.0",
+    "encryption_layers": [
+      "Fernet",
+      "AES-GCM"
+    ],
+    "security_level": "LOW",
+    "entropy_bits": 77
+  },
+  "hmac_signature": "0Y1xkbcCD0_LuoauxmZztFhjkxV86qoXavCXbzRNIBMgQZegEw72RVfWCY4ErRTCFImpI5ElGze2T_KiiYz1pw==",
+  "aes_tag": "3RxyE_o79Lz4eGLqpdS37g==",
+  "created_by": "emmy"
+}
